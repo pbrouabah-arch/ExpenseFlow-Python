@@ -16,7 +16,7 @@ A portfolio-ready command-line expense manager built with Python 3 and SQLite. I
 
 ## Setup
 ```bash
-git clone https://github.com/YOUR-USERNAME/expenseflow.git
+git clone https://github.com/pbrouabah-arch/expenseflow.git
 cd expenseflow
 ```
 Run commands from the project root:
